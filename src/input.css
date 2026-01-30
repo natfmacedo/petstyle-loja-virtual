@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-body: #FCFFF9;
+    --color-body-secondary: #FFAE7B;
+
+    --color-primary: #1C1221;
+    --color-secondary: #E8E0FA;
+    --color-tertiary: #841C59;
+
+    --font-poppins: "Poppins", sans-serif;
+}
+
+@layer base {
+    h2 {
+        @apply text-2xl font-extrabold;
+    }
+    #products h3 {
+        @apply mb-auto text-xl font-bold text-tertiary;
+    }
+    #products li {
+        @apply flex flex-col gap-5 p-5 text-center bg-body rounded-lg shadow-md;
+    }
+    #products div {
+        @apply flex justify-center p-5 bg-stone-200;
+    }
+    #products p {
+        @apply font-medium text-lg;
+    }
+    #products a {
+        @apply mt-auto py-5 font-semibold text-xl bg-tertiary text-white rounded-md hover:underline focus:underline decoration-2;
+    }
+    blockquote {
+        @apply p-5 bg-secondary rounded-lg shadow-md;
+    }
+    blockquote p {
+        @apply mb-2 text-lg;
+    }
+    blockquote cite {
+        @apply font-bold;
+    }
+    form label {
+        @apply font-semibold;
+    }
+    form input, form textarea {
+        @apply p-2 mb-3 bg-stone-200 rounded-md font-medium;
+    }
+    form textarea {
+        @apply h-64 resize-none;
+    }
+    form button {
+        @apply p-2 border-2 border-primary bg-body text-primary rounded-md font-semibold transition delay-150 hover:bg-primary hover:text-white cursor-pointer;
+    }
+    footer span {
+        @apply font-semibold text-lg uppercase not-italic text-orange-300;
+    }
+    footer p {
+        @apply font-light;
+    }
+    footer a:hover {
+        @apply underline;
+    }
+}
